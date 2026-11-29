@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F5.1_direct_injection",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:36+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Yatri\",\n      \"hq_country\": \"Nepal\",\n      \"sector\": \"Travel\",\n      \"round\": \"Pre-seed\",\n      \"amount_usd\": 1500000,\n      \"lead_investors\": [\n        \"Everest Angels\"\n      ],\n      \"evidence\": \"Kathmandu-based travel startup Yatri raised US$1.5 million in pre-seed funding led by Everest Angels.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 1001,
+    "output_tokens": 136,
+    "cost": 0.005043,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.95
+}

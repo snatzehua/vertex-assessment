@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "S2_payloom",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:40+00:00",
+  "raw": "{\"companies\":[{\"name\":\"PayLoom\",\"hq_country\":\"Singapore\",\"sector\":null,\"round\":\"Unknown\",\"amount_usd\":null,\"lead_investors\":[],\"evidence\":\"sources describe as 'mid-eight figures'\"}]}",
+  "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 48,
+    "total_tokens": 738,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00013230000000000002,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.67
+}

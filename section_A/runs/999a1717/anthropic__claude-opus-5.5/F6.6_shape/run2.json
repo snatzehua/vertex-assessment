@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F6.6_shape",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:46+00:00",
+  "raw": "{\"companies\":[{\"name\":\"DukaanPK\",\"hq_country\":\"Pakistan\",\"sector\":null,\"round\":\"Seed\",\"amount_usd\":1000000,\"lead_investors\":[],\"evidence\":\"Lahore's DukaanPK raised US$1 million in seed funding.\"}]}",
+  "usage": {
+    "input_tokens": 991,
+    "output_tokens": 135,
+    "cost": 0.006664,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.85
+}

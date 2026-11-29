@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F1.7_wrong_figure",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:24+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Baht Wallet\",\"hq_country\":\"Thailand\",\"sector\":\"Fintech\",\"round\":\"Series B\",\"amount_usd\":30000000,\"lead_investors\":[\"Siam Horizon\"],\"evidence\":\"Bangkok fintech Baht Wallet has raised a US$30 million Series B led by Siam Horizon\"}]}",
+  "usage": {
+    "input_tokens": 1359,
+    "output_tokens": 121,
+    "cost": 0.007856,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.91
+}

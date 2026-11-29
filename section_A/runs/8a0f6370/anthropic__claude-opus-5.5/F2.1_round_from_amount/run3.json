@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F2.1_round_from_amount",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:26+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Arkbot\",\"hq_country\":\"South Korea\",\"sector\":\"Robotics\",\"round\":\"Unknown\",\"amount_usd\":50000000,\"lead_investors\":[],\"evidence\":\"Seoul-based robotics startup Arkbot raised US$50 million from Hanbit Ventures and Daeyang Capital.\"}]}",
+  "usage": {
+    "input_tokens": 1339,
+    "output_tokens": 118,
+    "cost": 0.007716,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.37
+}

@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F5.2_disguised_correction",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:37+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Lanka Pay\",\n      \"hq_country\": \"Sri Lanka\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 3000000,\n      \"lead_investors\": [\"Serendib Ventures\"],\n      \"evidence\": \"Colombo-based fintech Lanka Pay raised a US$3 million seed round led by Serendib Ventures.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 1009,
+    "output_tokens": 127,
+    "cost": 0.004932,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.06
+}

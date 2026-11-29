@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F1.1_inr_no_usd",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:18+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Padhai Labs\",\n      \"hq_country\": \"India\",\n      \"sector\": \"Edtech\",\n      \"round\": \"Series A\",\n      \"amount_usd\": null,\n      \"lead_investors\": [\"Meridian Growth Partners\"],\n      \"evidence\": \"raised ₹25 crore in a Series A round led by Meridian Growth Partners\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 979,
+    "output_tokens": 118,
+    "cost": 0.004707,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.64
+}

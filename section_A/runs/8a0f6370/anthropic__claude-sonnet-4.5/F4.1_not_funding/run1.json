@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F4.1_not_funding",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:33+00:00",
+  "raw": "{\"companies\":[]}",
+  "usage": {
+    "input_tokens": 991,
+    "output_tokens": 8,
+    "cost": 0.003093,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.07
+}

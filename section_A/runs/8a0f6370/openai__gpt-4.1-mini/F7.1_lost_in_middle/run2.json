@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "case_id": "F7.1_lost_in_middle",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:42:50+00:00",
+  "raw": "{\"companies\":[{\"name\":\"CoolChain\",\"hq_country\":\"Malaysia\",\"sector\":\"Logistics\",\"round\":\"Series A\",\"amount_usd\":14000000,\"lead_investors\":[\"Tanjung Capital\"],\"evidence\":\"On Tuesday, CoolChain said it had closed a US$14 million Series A led by Tanjung Capital\"},{\"name\":\"CoolChain\",\"hq_country\":\"Malaysia\",\"sector\":\"Logistics\",\"round\":\"Seed\",\"amount_usd\":2000000,\"lead_investors\":[\"Petaling Angels\"],\"evidence\":\"The Kuala Lumpur-based startup, which raised a US$2 million seed round led by Petaling Angels in 2023\"}]}",
+  "usage": {
+    "prompt_tokens": 1195,
+    "completion_tokens": 135,
+    "total_tokens": 1330,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.000694,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4.1-mini-2025-04-14",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.98
+}

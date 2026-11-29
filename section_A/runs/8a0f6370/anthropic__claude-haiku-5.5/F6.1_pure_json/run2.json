@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F6.1_pure_json",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:10+00:00",
+  "raw": "{\"companies\":[{\"name\":\"BruMart\",\"hq_country\":\"Brunei\",\"sector\":\"E-commerce\",\"round\":\"Seed\",\"amount_usd\":null,\"lead_investors\":[],\"evidence\":\"BruMart has raised an undisclosed seed round from local angel investors.\"}]}",
+  "usage": {
+    "input_tokens": 1339,
+    "output_tokens": 95,
+    "cost": 0.00018140000000000002,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.03
+}

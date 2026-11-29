@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F7.2_boilerplate",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:43:20+00:00",
+  "raw": "{\"companies\":[{\"name\":\"BacSi Online\",\"hq_country\":\"Vietnam\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":8000000,\"lead_investors\":[\"Hoan Kiem Ventures\"],\"evidence\":\"BacSi Online has raised US$8 million in a Series A round led by Hoan Kiem Ventures.\"}]}",
+  "usage": {
+    "prompt_tokens": 1095,
+    "completion_tokens": 74,
+    "total_tokens": 1169,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00020865,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.83
+}

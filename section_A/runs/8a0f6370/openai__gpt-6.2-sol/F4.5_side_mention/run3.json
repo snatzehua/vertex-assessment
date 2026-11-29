@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "F4.5_side_mention",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:38+00:00",
+  "raw": "{\n  \"companies\": [\n    {\n      \"name\": \"PromptLend\",\n      \"hq_country\": \"Thailand\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Series B\",\n      \"amount_usd\": 15000000,\n      \"lead_investors\": [\"Chao Phraya Capital\"],\n      \"evidence\": \"Thai fintech PromptLend raised a US$15 million Series B led by Chao Phraya Capital.\"\n    },\n    {\n      \"name\": \"CashKu\",\n      \"hq_country\": \"Indonesia\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 6000000,\n      \"lead_investors\": [\"Java Ventures\"],\n      \"evidence\": \"competitor CashKu, based in Jakarta, also raised US$6 million in a seed round led by Java Ventures.\"\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 937,
+    "completion_tokens": 190,
+    "total_tokens": 1127,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.003774,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 3.19
+}

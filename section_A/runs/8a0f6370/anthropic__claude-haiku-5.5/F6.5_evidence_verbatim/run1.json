@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F6.5_evidence_verbatim",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:12+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Tradelinx\",\"hq_country\":\"Singapore\",\"sector\":\"Supply-Chain Software\",\"round\":\"Series A\",\"amount_usd\":9000000,\"lead_investors\":[\"Raffles Growth Partners\"],\"evidence\":\"said it had closed a US$9 million Series A round led by Raffles Growth Partners\"}]}",
+  "usage": {
+    "input_tokens": 1406,
+    "output_tokens": 377,
+    "cost": 0.00032910000000000003,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.79
+}

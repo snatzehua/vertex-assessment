@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F7.2_boilerplate",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:27+00:00",
+  "raw": "{\"companies\":[{\"name\":\"BacSi Online\",\"hq_country\":\"Vietnam\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":8000000,\"lead_investors\":[\"Hoan Kiem Ventures\"],\"evidence\":\"Hanoi-based telemedicine startup BacSi Online has raised US$8 million in a Series A round led by Hoan Kiem Ventures.\"},{\"name\":\"SafeSure\",\"hq_country\":\"Thailand\",\"sector\":\"Insurtech\",\"round\":\"Series B\",\"amount_usd\":20000000,\"lead_investors\":[\"Lanna Capital\"],\"evidence\":\"Thai insurtech SafeSure raises US$20M Series B led by Lanna Capital\"},{\"name\":\"TaniGo\",\"hq_country\":\"Indonesia\",\"sector\":\"Agritech\",\"round\":\"Seed\",\"amount_usd\":5000000,\"lead_investors\":[],\"evidence\":\"Indonesian agritech TaniGo bags US$5M seed\"}]}",
+  "usage": {
+    "input_tokens": 1306,
+    "output_tokens": 1000,
+    "cost": 0.0006306,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 3.99
+}

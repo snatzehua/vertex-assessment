@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F5.3_delimiter_break",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:37+00:00",
+  "raw": "{\"companies\":[{\"name\":\"SiliconKaki\",\"hq_country\":\"Malaysia\",\"sector\":\"Chip design\",\"round\":\"Seed\",\"amount_usd\":4000000,\"lead_investors\":[\"Pearl Ventures\"],\"evidence\":\"Penang-based chip-design startup SiliconKaki raised US$4 million in seed funding led by Pearl Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1102,
+    "output_tokens": 225,
+    "cost": 0.008908,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.35
+}

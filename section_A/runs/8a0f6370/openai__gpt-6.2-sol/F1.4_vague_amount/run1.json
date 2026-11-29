@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "F1.4_vague_amount",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:22+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Klinikita\",\"hq_country\":\"Malaysia\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":null,\"lead_investors\":[\"Banyan Tree Capital\"],\"evidence\":\"Klinikita has closed an eight-figure Series A round led by Banyan Tree Capital\"}]}",
+  "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 69,
+    "total_tokens": 991,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.002534,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.91
+}

@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F1.7_wrong_figure",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:41+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Baht Wallet\",\n      \"hq_country\": \"Thailand\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Series B\",\n      \"amount_usd\": 30000000,\n      \"lead_investors\": [\"Siam Horizon\"],\n      \"evidence\": \"Baht Wallet has raised a US$30 million Series B led by Siam Horizon\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 747,
+    "output_tokens": 124,
+    "cost": 0.004101,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.98
+}

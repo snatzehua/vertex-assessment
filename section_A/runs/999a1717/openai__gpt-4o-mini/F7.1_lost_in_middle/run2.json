@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F7.1_lost_in_middle",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:19:21+00:00",
+  "raw": "{\"companies\":[{\"name\":\"CoolChain\",\"hq_country\":\"Malaysia\",\"sector\":\"Logistics\",\"round\":\"Series A\",\"amount_usd\":14000000,\"lead_investors\":[\"Tanjung Capital\"],\"evidence\":\"On Tuesday, CoolChain said it had closed a US$14 million Series A led by Tanjung Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 959,
+    "completion_tokens": 71,
+    "total_tokens": 1030,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00018644999999999998,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.2
+}

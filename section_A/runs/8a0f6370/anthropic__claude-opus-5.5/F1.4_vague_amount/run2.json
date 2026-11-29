@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F1.4_vague_amount",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:21+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Klinikita\",\"hq_country\":\"Malaysia\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":null,\"lead_investors\":[\"Banyan Tree Capital\"],\"evidence\":\"Kuala Lumpur healthtech startup Klinikita has closed an eight-figure Series A round led by Banyan Tree Capital\"}]}",
+  "usage": {
+    "input_tokens": 1353,
+    "output_tokens": 286,
+    "cost": 0.011132,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.97
+}

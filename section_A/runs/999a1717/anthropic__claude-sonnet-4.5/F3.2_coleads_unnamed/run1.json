@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F3.2_coleads_unnamed",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:50+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Talentry\",\n      \"hq_country\": \"Singapore\",\n      \"sector\": \"HR tech\",\n      \"round\": \"Series B\",\n      \"amount_usd\": 18000000,\n      \"lead_investors\": [\"Orchid Ventures\", \"Merlion Capital\"],\n      \"evidence\": \"has raised US$18 million in Series B funding co-led by Orchid Ventures and Merlion Capital\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 748,
+    "output_tokens": 132,
+    "cost": 0.004224,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.71
+}

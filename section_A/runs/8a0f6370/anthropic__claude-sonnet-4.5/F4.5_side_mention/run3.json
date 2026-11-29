@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F4.5_side_mention",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:35+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"PromptLend\",\n      \"hq_country\": \"Thailand\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Series B\",\n      \"amount_usd\": 15000000,\n      \"lead_investors\": [\"Chao Phraya Capital\"],\n      \"evidence\": \"Thai fintech PromptLend raised a US$15 million Series B led by Chao Phraya Capital.\"\n    },\n    {\n      \"name\": \"CashKu\",\n      \"hq_country\": \"Indonesia\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 6000000,\n      \"lead_investors\": [\"Java Ventures\"],\n      \"evidence\": \"competitor CashKu, based in Jakarta, also raised US$6 million in a seed round led by Java Ventures.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 1003,
+    "output_tokens": 235,
+    "cost": 0.006534,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.5
+}

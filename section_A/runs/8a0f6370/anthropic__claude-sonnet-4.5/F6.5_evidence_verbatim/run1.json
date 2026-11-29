@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F6.5_evidence_verbatim",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:43+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Tradelinx\",\n      \"hq_country\": \"Singapore\",\n      \"sector\": \"Supply-Chain Software\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 9000000,\n      \"lead_investors\": [\n        \"Raffles Growth Partners\"\n      ],\n      \"evidence\": \"closed a US$9 million Series A round led by Raffles Growth Partners\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 1032,
+    "output_tokens": 126,
+    "cost": 0.004986,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.83
+}

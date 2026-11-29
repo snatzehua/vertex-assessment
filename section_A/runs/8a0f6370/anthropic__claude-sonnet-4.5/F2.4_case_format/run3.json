@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F2.4_case_format",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:28+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"HocVui\",\n      \"hq_country\": \"Vietnam\",\n      \"sector\": \"Edtech\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 6000000,\n      \"lead_investors\": [\"Red River Ventures\"],\n      \"evidence\": \"HocVui closed a series-a funding round of US$6 million, led by Red River Ventures.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 978,
+    "output_tokens": 124,
+    "cost": 0.004794,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.79
+}

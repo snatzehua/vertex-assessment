@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F2.2b_round_mapping_pre_a",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:46+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Borneo Trails\",\n      \"hq_country\": \"Malaysia\",\n      \"sector\": \"Tourism\",\n      \"round\": \"Unknown\",\n      \"amount_usd\": 1800000,\n      \"lead_investors\": [\n        \"Sarawak Angels\"\n      ],\n      \"evidence\": \"Borneo Trails raised US$1.8 million in a pre-Series A round led by Sarawak Angels.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 734,
+    "output_tokens": 132,
+    "cost": 0.004182,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.97
+}

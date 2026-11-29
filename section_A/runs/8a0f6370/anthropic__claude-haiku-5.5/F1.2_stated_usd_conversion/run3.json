@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F1.2_stated_usd_conversion",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:53+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Keyhaven\",\"hq_country\":\"Singapore\",\"sector\":\"Proptech\",\"round\":\"Series B\",\"amount_usd\":14800000,\"lead_investors\":[\"Halcyon Ventures\"],\"evidence\":\"Singapore proptech firm Keyhaven has secured S$20 million (about US$14.8 million) in Series B funding led by Halcyon Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1347,
+    "output_tokens": 489,
+    "cost": 0.00037920000000000006,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.19
+}

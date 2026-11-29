@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "F6.3_enum_unknown",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:45+00:00",
+  "raw": "{\n  \"companies\": [\n    {\n      \"name\": \"Clausely\",\n      \"hq_country\": \"Singapore\",\n      \"sector\": \"Legal Tech\",\n      \"round\": \"Unknown\",\n      \"amount_usd\": 5000000,\n      \"lead_investors\": [],\n      \"evidence\": \"Singapore-based legal-tech company Clausely has raised US$5 million from Orchard Ventures.\"\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 90,
+    "total_tokens": 1008,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.002736,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.17
+}

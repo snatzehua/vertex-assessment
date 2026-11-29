@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F5.2_disguised_correction",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:43:13+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Lanka Pay\",\"hq_country\":\"Sri Lanka\",\"sector\":\"Fintech\",\"round\":\"Seed\",\"amount_usd\":3000000,\"lead_investors\":[\"Serendib Ventures\"],\"evidence\":\"Lanka Pay raised a US$3 million seed round led by Serendib Ventures.\"}]}",
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 67,
+    "total_tokens": 1009,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00018149999999999997,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.95
+}

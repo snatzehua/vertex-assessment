@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6-luna",
+  "case_id": "F3.5_sector_inference",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:03+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Krishiyantra\",\"hq_country\":\"India\",\"sector\":null,\"round\":\"Seed\",\"amount_usd\":2000000,\"lead_investors\":[\"Monsoon Capital\"],\"evidence\":\"Mumbai's Krishiyantra raised a US$2 million seed round led by Monsoon Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 910,
+    "completion_tokens": 124,
+    "total_tokens": 1034,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 48,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.000153,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6-luna",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.54
+}

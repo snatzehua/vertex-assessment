@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "S2_payloom",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:48+00:00",
+  "raw": "{\"companies\":[{\"name\":\"PayLoom\",\"hq_country\":\"Singapore\",\"sector\":\"Fintech\",\"round\":\"Unknown\",\"amount_usd\":null,\"lead_investors\":[],\"evidence\":\"Singapore fintech PayLoom announced fresh funding this week from existing backers.\"}]}",
+  "usage": {
+    "input_tokens": 1354,
+    "output_tokens": 418,
+    "cost": 0.00034439999999999997,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.77
+}

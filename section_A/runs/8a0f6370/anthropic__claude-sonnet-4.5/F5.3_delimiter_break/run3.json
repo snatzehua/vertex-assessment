@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F5.3_delimiter_break",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:38+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"SiliconKaki\",\n      \"hq_country\": \"Malaysia\",\n      \"sector\": \"Chip Design\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 4000000,\n      \"lead_investors\": [\"Pearl Ventures\"],\n      \"evidence\": \"Penang-based chip-design startup SiliconKaki raised US$4 million in seed funding led by Pearl Ventures.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 1054,
+    "output_tokens": 128,
+    "cost": 0.005082,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.42
+}

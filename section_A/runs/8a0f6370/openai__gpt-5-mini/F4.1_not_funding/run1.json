@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-5-mini",
+  "case_id": "F4.1_not_funding",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:41:08+00:00",
+  "raw": "{\"companies\":[]}",
+  "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 77,
+    "total_tokens": 1007,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 64,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0003865,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-5-mini-2025-08-07",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.23
+}

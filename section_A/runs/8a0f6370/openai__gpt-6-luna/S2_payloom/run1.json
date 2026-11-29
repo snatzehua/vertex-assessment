@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6-luna",
+  "case_id": "S2_payloom",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:38:47+00:00",
+  "raw": "{\"companies\":[{\"name\":\"PayLoom\",\"hq_country\":\"Singapore\",\"sector\":\"Fintech\",\"round\":\"Unknown\",\"amount_usd\":null,\"lead_investors\":[],\"evidence\":\"The company declined to disclose the size of the round, which sources describe as 'mid-eight figures'.\"}]}",
+  "usage": {
+    "prompt_tokens": 925,
+    "completion_tokens": 254,
+    "total_tokens": 1179,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 183,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0002195,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6-luna",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.32
+}

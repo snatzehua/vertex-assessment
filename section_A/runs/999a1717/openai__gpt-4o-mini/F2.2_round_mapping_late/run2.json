@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F2.2_round_mapping_late",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:55+00:00",
+  "raw": "{\"companies\":[{\"name\":\"CargoMesh\",\"hq_country\":\"Hong Kong\",\"sector\":\"Logistics\",\"round\":\"Series C+\",\"amount_usd\":120000000,\"lead_investors\":[\"Pearl River Capital\"],\"evidence\":\"CargoMesh has closed a US$120 million Series E round led by Pearl River Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 678,
+    "completion_tokens": 68,
+    "total_tokens": 746,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0001425,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.91
+}

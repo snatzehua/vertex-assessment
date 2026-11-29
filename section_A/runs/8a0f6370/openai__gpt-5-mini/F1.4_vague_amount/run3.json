@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-5-mini",
+  "case_id": "F1.4_vague_amount",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:40:17+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Klinikita\",\"hq_country\":\"Malaysia\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":null,\"lead_investors\":[\"Banyan Tree Capital\"],\"evidence\":\"Kuala Lumpur healthtech startup Klinikita has closed an eight-figure Series A round led by Banyan Tree Capital, according to people familiar with the matter.\"}]}",
+  "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 729,
+    "total_tokens": 1651,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 640,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0016885,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-5-mini-2025-08-07",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 9.74
+}

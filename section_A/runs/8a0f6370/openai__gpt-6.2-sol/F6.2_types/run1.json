@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "F6.2_types",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:44+00:00",
+  "raw": "{\n  \"companies\": [\n    {\n      \"name\": \"FlowDesk\",\n      \"hq_country\": \"Taiwan\",\n      \"sector\": \"SaaS\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 3200000,\n      \"lead_investors\": [\"Jade Mountain Ventures\"],\n      \"evidence\": \"FlowDesk raised US$3.2M (roughly NT$100M) in its Series A\"\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 925,
+    "completion_tokens": 102,
+    "total_tokens": 1027,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00287,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.47
+}

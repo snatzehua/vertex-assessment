@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "S1_kirana_fleet",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:16+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Kirana Fleet\",\n      \"hq_country\": \"Indonesia\",\n      \"sector\": \"Logistics\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 12000000,\n      \"lead_investors\": [\"Northbridge Capital\"],\n      \"evidence\": \"raised a US$12 million Series A led by Northbridge Capital\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 982,
+    "output_tokens": 114,
+    "cost": 0.004656,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.67
+}

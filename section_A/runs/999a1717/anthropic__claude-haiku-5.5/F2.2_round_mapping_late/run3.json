@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F2.2_round_mapping_late",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:05+00:00",
+  "raw": "{\"companies\":[{\"name\":\"CargoMesh\",\"hq_country\":\"Hong Kong\",\"sector\":\"Logistics\",\"round\":\"Series C+\",\"amount_usd\":120000000,\"lead_investors\":[\"Pearl River Capital\"],\"evidence\":\"Hong Kong-based logistics platform CargoMesh has closed a US$120 million Series E round led by Pearl River Capital.\"}]}",
+  "usage": {
+    "input_tokens": 1010,
+    "output_tokens": 130,
+    "cost": 0.000166,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 0.95
+}

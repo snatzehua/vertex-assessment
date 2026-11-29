@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F1.8_mixed_instruments",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:52+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Volta Moto\",\"hq_country\":\"Indonesia\",\"sector\":\"EV\",\"round\":\"Series B\",\"amount_usd\":15000000,\"lead_investors\":[\"Garuda Partners\"],\"evidence\":\"secured US$25 million, comprising a US$15 million Series B equity round led by Garuda Partners\"}]}",
+  "usage": {
+    "prompt_tokens": 697,
+    "completion_tokens": 68,
+    "total_tokens": 765,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00014534999999999998,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.02
+}

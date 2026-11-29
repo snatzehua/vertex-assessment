@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F4.3_rumoured",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:34+00:00",
+  "raw": "{\"companies\":[]}",
+  "usage": {
+    "input_tokens": 1036,
+    "output_tokens": 26,
+    "cost": 0.004664,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 0.94
+}

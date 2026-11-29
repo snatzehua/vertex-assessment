@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "F6.1_pure_json",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:43+00:00",
+  "raw": "{\"companies\":[{\"name\":\"BruMart\",\"hq_country\":\"Brunei\",\"sector\":\"E-Commerce\",\"round\":\"Seed\",\"amount_usd\":null,\"lead_investors\":[],\"evidence\":\"BruMart has raised an undisclosed seed round from local angel investors.\"}]}",
+  "usage": {
+    "prompt_tokens": 913,
+    "completion_tokens": 58,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.002406,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.67
+}

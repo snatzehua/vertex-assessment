@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F7.3_consistency",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:19:24+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Billzy\",\"hq_country\":\"India\",\"sector\":null,\"round\":\"Seed\",\"amount_usd\":4000000,\"lead_investors\":[\"Deccan Seed\"],\"evidence\":\"\\\"Billzy raised $4M from Deccan Seed and a clutch of angels\\\"\"}]}",
+  "usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 62,
+    "total_tokens": 748,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0001401,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.75
+}

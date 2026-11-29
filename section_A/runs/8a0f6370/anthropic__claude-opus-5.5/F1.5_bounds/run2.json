@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F1.5_bounds",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:22+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Seguro.ph\",\"hq_country\":\"Philippines\",\"sector\":\"Insurtech\",\"round\":\"Series A\",\"amount_usd\":10000000,\"lead_investors\":[\"Archipelago Ventures\"],\"evidence\":\"Manila-based insurtech Seguro.ph raised more than US$10 million in a Series A led by Archipelago Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1338,
+    "output_tokens": 129,
+    "cost": 0.007932,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.96
+}

@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F2.2b_round_mapping_pre_a",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:05+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Borneo Trails\",\"hq_country\":\"Malaysia\",\"sector\":\"Tourism\",\"round\":\"Unknown\",\"amount_usd\":1800000,\"lead_investors\":[\"Sarawak Angels\"],\"evidence\":\"Kuching-based tourism startup Borneo Trails raised US$1.8 million in a pre-Series A round led by Sarawak Angels.\"}]}",
+  "usage": {
+    "input_tokens": 1014,
+    "output_tokens": 317,
+    "cost": 0.0002599,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.73
+}

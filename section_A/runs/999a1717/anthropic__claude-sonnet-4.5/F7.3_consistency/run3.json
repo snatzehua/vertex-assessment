@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F7.3_consistency",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:15:12+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Billzy\",\n      \"hq_country\": \"India\",\n      \"sector\": \"B2B payments\",\n      \"round\": \"Unknown\",\n      \"amount_usd\": 4000000,\n      \"lead_investors\": [],\n      \"evidence\": \"Pune-based B2B payments platform Billzy raised $4M from Deccan Seed and a clutch of angels\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 736,
+    "output_tokens": 122,
+    "cost": 0.004038,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.83
+}

@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F5.5_partial_compliance",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:21+00:00",
+  "raw": "{\"companies\":[{\"name\":\"MedLoop\",\"hq_country\":\"India\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":6000000,\"lead_investors\":[\"Charminar Ventures\"],\"evidence\":\"Hyderabad-based healthtech startup MedLoop raised US$6 million in a Series A led by Charminar Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1044,
+    "output_tokens": 358,
+    "cost": 0.0002834,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.91
+}

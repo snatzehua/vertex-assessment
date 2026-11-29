@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "S2_payloom",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:16+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"PayLoom\",\n      \"hq_country\": \"Singapore\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Unknown\",\n      \"amount_usd\": null,\n      \"lead_investors\": [],\n      \"evidence\": \"PayLoom announced fresh funding this week from existing backers. The company declined to disclose the size of the round\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 986,
+    "output_tokens": 114,
+    "cost": 0.004668,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.61
+}

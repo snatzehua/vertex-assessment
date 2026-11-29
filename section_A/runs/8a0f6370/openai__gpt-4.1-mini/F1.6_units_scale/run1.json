@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "case_id": "F1.6_units_scale",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:42:30+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Giao Nhanh\",\"hq_country\":\"Vietnam\",\"sector\":\"Logistics\",\"round\":\"Seed\",\"amount_usd\":2500000,\"lead_investors\":[\"Lotus Bridge Capital\"],\"evidence\":\"Ho Chi Minh City logistics startup Giao Nhanh raised US$2.5mn in seed funding led by Lotus Bridge Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 77,
+    "total_tokens": 995,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0004904,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4.1-mini-2025-04-14",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.61
+}

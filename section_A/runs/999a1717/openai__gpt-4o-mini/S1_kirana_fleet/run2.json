@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "S1_kirana_fleet",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:40+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Kirana Fleet\",\"hq_country\":\"Indonesia\",\"sector\":\"Logistics\",\"round\":\"Series A\",\"amount_usd\":12000000,\"lead_investors\":[\"Northbridge Capital\"],\"evidence\":\"Kirana Fleet has raised a US$12 million Series A led by Northbridge Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 685,
+    "completion_tokens": 66,
+    "total_tokens": 751,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00014235,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.0
+}

@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F2.2b_round_mapping_pre_a",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:55+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Borneo Trails\",\"hq_country\":\"Malaysia\",\"sector\":\"Tourism\",\"round\":\"Pre-seed\",\"amount_usd\":1800000,\"lead_investors\":[\"Sarawak Angels\"],\"evidence\":\"Borneo Trails raised US$1.8 million in a pre-Series A round led by Sarawak Angels.\"}]}",
+  "usage": {
+    "prompt_tokens": 683,
+    "completion_tokens": 71,
+    "total_tokens": 754,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00014505,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.13
+}

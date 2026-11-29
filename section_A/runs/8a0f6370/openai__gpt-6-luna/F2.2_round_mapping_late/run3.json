@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6-luna",
+  "case_id": "F2.2_round_mapping_late",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:38:58+00:00",
+  "raw": "{\"companies\":[{\"name\":\"CargoMesh\",\"hq_country\":\"Hong Kong\",\"sector\":\"Logistics\",\"round\":\"Series C+\",\"amount_usd\":120000000,\"lead_investors\":[\"Pearl River Capital\"],\"evidence\":\"Hong Kong-based logistics platform CargoMesh has closed a US$120 million Series E round led by Pearl River Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 913,
+    "completion_tokens": 186,
+    "total_tokens": 1099,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 104,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0001843,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6-luna",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.75
+}

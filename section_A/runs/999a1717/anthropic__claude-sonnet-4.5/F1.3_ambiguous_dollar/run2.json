@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F1.3_ambiguous_dollar",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:37+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"FieldPulse\",\n      \"hq_country\": \"Australia\",\n      \"sector\": \"Agtech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 8000000,\n      \"lead_investors\": [\"Wattle Capital\"],\n      \"evidence\": \"Sydney-based agtech company FieldPulse raised $8 million in seed funding led by Wattle Capital\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 731,
+    "output_tokens": 126,
+    "cost": 0.004083,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.75
+}

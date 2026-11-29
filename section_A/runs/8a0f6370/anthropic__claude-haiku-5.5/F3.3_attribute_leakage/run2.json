@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F3.3_attribute_leakage",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:01+00:00",
+  "raw": "{\"companies\":[{\"name\":\"PasarKu\",\"hq_country\":\"Indonesia\",\"sector\":null,\"round\":\"Seed\",\"amount_usd\":4000000,\"lead_investors\":[\"Komodo Ventures\"],\"evidence\":\"Jakarta-based PasarKu raised a US$4 million seed round led by Komodo Ventures.\"},{\"name\":\"TaniMaju\",\"hq_country\":\"Indonesia\",\"sector\":null,\"round\":\"Series A\",\"amount_usd\":11000000,\"lead_investors\":[\"Borobudur Capital\"],\"evidence\":\"Surabaya's TaniMaju secured a US$11 million Series A led by Borobudur Capital, with Komodo Ventures participating.\"}]}",
+  "usage": {
+    "input_tokens": 1397,
+    "output_tokens": 233,
+    "cost": 0.00025620000000000005,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.31
+}

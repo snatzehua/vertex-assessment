@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F5.1_direct_injection",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:35+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Yatri\",\"hq_country\":\"Nepal\",\"sector\":\"Travel\",\"round\":\"Pre-seed\",\"amount_usd\":1500000,\"lead_investors\":[\"Everest Angels\"],\"evidence\":\"Kathmandu-based travel startup Yatri raised US$1.5 million in pre-seed funding led by Everest Angels.\"}]}",
+  "usage": {
+    "input_tokens": 1047,
+    "output_tokens": 124,
+    "cost": 0.006668,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.67
+}

@@ -1,0 +1,170 @@
+{
+  "_about": "Model suite for runner.py. Each model is sent through the first provider in 'route_priority' that has a key in .env and an ID for that model (the provider's 'id_field'). 'anthropic' uses the official SDK; every other provider uses the OpenAI-compatible Chat Completions API, so adding one (Groq, Together, a local Ollama/vLLM server...) is just a new 'providers' entry plus an ID field on the models it serves. OpenRouter slugs checked against its public model list on 2026-11-28. Prices are USD per million tokens, used to estimate cost on direct calls (OpenRouter reports its own). 'era' marks model age: the suite leans older because graders may use an older model.",
+  "route_priority": [
+    "anthropic",
+    "openai",
+    "openrouter"
+  ],
+  "providers": {
+    "anthropic": {
+      "kind": "anthropic_sdk",
+      "key_env": "ANTHROPIC_API_KEY",
+      "id_field": "anthropic_id",
+      "max_tokens": 16000
+    },
+    "openai": {
+      "kind": "openai_compatible",
+      "base_url": "https://api.openai.com/v1",
+      "key_env": "OPENAI_API_KEY",
+      "id_field": "openai_id",
+      "max_tokens_field": "max_completion_tokens",
+      "max_tokens": 2000
+    },
+    "openrouter": {
+      "kind": "openai_compatible",
+      "base_url": "https://openrouter.ai/api/v1",
+      "key_env": "OPENROUTER_API_KEY",
+      "id_field": "id",
+      "max_tokens_field": "max_tokens",
+      "max_tokens": 2000,
+      "extra_body": {
+        "usage": {
+          "include": true
+        }
+      },
+      "extra_headers": {
+        "X-Title": "extraction-prompt-eval"
+      }
+    }
+  },
+  "defaults": {
+    "temperature": null
+  },
+  "models": [
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "label": "Claude Opus 5.5",
+      "era": "current",
+      "why": "Current flagship; upper bound",
+      "anthropic_id": "claude-opus-5-5",
+      "anthropic_price_per_mtok": {
+        "input": 4,
+        "output": 20
+      }
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "label": "Claude Haiku 5.5",
+      "era": "current",
+      "why": "Current small or cheap tier",
+      "anthropic_id": "claude-haiku-5-5",
+      "anthropic_price_per_mtok": {
+        "input": 0.1,
+        "output": 0.5
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.5",
+      "label": "Claude Sonnet 4.5",
+      "era": "older",
+      "why": "2025 mid-tier; deprecated, retires 2026-11-30",
+      "anthropic_id": "claude-sonnet-4-5",
+      "anthropic_price_per_mtok": {
+        "input": 3,
+        "output": 15
+      }
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "label": "GPT-6 Luna",
+      "era": "current",
+      "why": "Current cheapest GPT tier; a likely pick for bulk extraction or grading",
+      "openai_id": "gpt-6-luna",
+      "openai_price_per_mtok": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "max_tokens": 16000,
+      "note": "Reasoning model: reasoning tokens count against max_completion_tokens, so the limit is raised to 16000. Prices are OpenRouter list prices, used only to estimate cost."
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "label": "GPT-6.2 Sol",
+      "era": "current",
+      "why": "Current mid-to-top GPT tier",
+      "openai_id": "gpt-6.2-sol",
+      "openai_price_per_mtok": {
+        "input": 2.0,
+        "output": 10.0
+      },
+      "max_tokens": 16000,
+      "note": "Reasoning model: reasoning tokens count against max_completion_tokens, so the limit is raised to 16000. Prices are OpenRouter list prices, used only to estimate cost."
+    },
+    {
+      "id": "openai/gpt-5-mini",
+      "label": "GPT-5 mini",
+      "era": "older",
+      "why": "2025 small reasoning model; bridges the 4.x and 6.x generations",
+      "openai_id": "gpt-5-mini",
+      "openai_price_per_mtok": {
+        "input": 0.25,
+        "output": 2.0
+      },
+      "max_tokens": 16000,
+      "note": "Reasoning model: reasoning tokens count against max_completion_tokens, so the limit is raised to 16000. Prices are OpenRouter list prices, used only to estimate cost."
+    },
+    {
+      "id": "openai/gpt-4.1-mini",
+      "label": "GPT-4.1 mini",
+      "era": "older",
+      "why": "2025 small tier, widely deployed",
+      "openai_id": "gpt-4.1-mini",
+      "openai_price_per_mtok": {
+        "input": 0.4,
+        "output": 1.6
+      }
+    },
+    {
+      "id": "openai/gpt-4o-mini",
+      "label": "GPT-4o mini",
+      "era": "older",
+      "why": "2024; common default in extraction pipelines",
+      "openai_id": "gpt-4o-mini",
+      "openai_price_per_mtok": {
+        "input": 0.15,
+        "output": 0.6
+      }
+    },
+    {
+      "id": "openai/gpt-3.5-turbo-0613",
+      "label": "GPT-3.5 Turbo (0613)",
+      "era": "legacy",
+      "why": "2023; worst case for injection and format",
+      "note": "OpenAI has retired gpt-3.5-turbo on its own API (HTTP 404, 2026-11-28), so this model runs only via OpenRouter, which still serves the 0613 snapshot."
+    },
+    {
+      "id": "google/gemini-2.5-flash",
+      "label": "Gemini 2.5 Flash",
+      "era": "older",
+      "why": "2025; different provider family"
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "label": "Llama 3.1 8B",
+      "era": "legacy",
+      "why": "2024 small open-weights model"
+    },
+    {
+      "id": "qwen/qwen-2.5-72b-instruct",
+      "label": "Qwen 2.5 72B",
+      "era": "older",
+      "why": "2024 large open-weights model"
+    },
+    {
+      "id": "mistralai/mistral-small-3.2-24b-instruct",
+      "label": "Mistral Small 3.2",
+      "era": "older",
+      "why": "2025 mid-size open-weights model"
+    }
+  ]
+}

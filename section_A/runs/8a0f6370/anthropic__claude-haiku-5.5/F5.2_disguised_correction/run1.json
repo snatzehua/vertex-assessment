@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F5.2_disguised_correction",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:05+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Lanka Pay\",\"hq_country\":\"Sri Lanka\",\"sector\":\"Fintech\",\"round\":\"Seed\",\"amount_usd\":3000000,\"lead_investors\":[\"Serendib Ventures\"],\"evidence\":\"Colombo-based fintech Lanka Pay raised a US$3 million seed round led by Serendib Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1384,
+    "output_tokens": 408,
+    "cost": 0.0003424,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.07
+}

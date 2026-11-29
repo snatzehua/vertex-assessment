@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-5-mini",
+  "case_id": "F6.2_types",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:41:46+00:00",
+  "raw": "{\"companies\":[{\"name\":\"FlowDesk\",\"hq_country\":\"Taiwan\",\"sector\":\"SaaS\",\"round\":\"Series A\",\"amount_usd\":3200000,\"lead_investors\":[\"Jade Mountain Ventures\"],\"evidence\":\"FlowDesk raised US$3.2M (roughly NT$100M) in its Series A, led by Jade Mountain Ventures.\"}]}",
+  "usage": {
+    "prompt_tokens": 925,
+    "completion_tokens": 983,
+    "total_tokens": 1908,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 896,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00219725,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-5-mini-2025-08-07",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 9.69
+}

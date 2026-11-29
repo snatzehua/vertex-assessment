@@ -1,0 +1,23 @@
+row,csv_line,date,company,sector,round,amount,currency,source,date_iso,in_q3_2026,sector_norm,company_norm,rate_to_usd,amount_usd,counted,duplicate_of_row,outlier_flag
+1,2,2026-06-28,SwiftSend,Fintech,Series A,15000000,USD,TechWire,2026-06-28,False,Fintech,swiftsend,1,15000000,True,,False
+2,3,2026-07-03,Kirana Fleet,Logistics,Series A,12000000,USD,TechWire,2026-07-03,True,Logistics,kirana fleet,1,12000000,True,,False
+3,4,2026-07-04,Kirana Fleet Pte Ltd,Logistics,Series A,12000000,USD,AsiaDeals,2026-07-04,True,Logistics,kirana fleet,1,12000000,False,2,False
+4,5,2026-07-09,MediNest,Healthtech,Seed,2000000,USD,AsiaDeals,2026-07-09,True,Healthtech,medinest,1,2000000,True,,False
+5,6,2026-07-15,PayLoom,Fintech,Series B,18000000,USD,TechWire,2026-07-15,True,Fintech,payloom,1,18000000,True,,False
+6,7,2026-07-15,PayLoom,FinTech,Series B,18000000,USD,Press release,2026-07-15,True,Fintech,payloom,1,18000000,False,5,False
+7,8,2026-07-22,AgroSense,Agritech,Seed,400000000,INR,AsiaDeals,2026-07-22,True,Agritech,agrosense,0.012,4800000,True,,False
+8,9,2026-07-30,WasteWise,Climate,Pre-seed,600000,USD,TechWire,2026-07-30,True,Climate,wastewise,1,600000,True,,False
+9,10,2026-08-05,LedgerLeaf,Fintech,Seed,250000000,USD,Press release,2026-08-05,True,Fintech,ledgerleaf,1,250000000,True,,True
+10,11,2026-08-08,SolarSprout,Climate,Series A,10000000,USD,AsiaDeals,2026-08-08,True,Climate,solarsprout,1,10000000,True,,False
+11,12,2026-08-12,Portline,Logistics,Series B,25000000,SGD,TechWire,2026-08-12,True,Logistics,portline,0.77,19250000,True,,False
+12,13,2026-08-18,CareGrid,Healthtech,Series B,30000000,USD,TechWire,2026-08-18,True,Healthtech,caregrid,1,30000000,True,,False
+13,14,2026-08-20,RouteNine,Logistics,Pre-seed,800000,USD,AsiaDeals,2026-08-20,True,Logistics,routenine,1,800000,True,,False
+14,15,2026-08-30,CropIQ,Agritech,Seed,3000000,USD,TechWire,2026-08-30,True,Agritech,cropiq,1,3000000,True,,False
+15,16,2026-09-02,HaulHub,Logistics,Seed,3500000,USD,AsiaDeals,2026-09-02,True,Logistics,haulhub,1,3500000,True,,False
+16,17,2026-09-03,VitaLab,Healthtech,Series A,7000000,SGD,Press release,2026-09-03,True,Healthtech,vitalab,0.77,5390000,True,,False
+17,18,2026-09-10,Kopi Pay,FinTech,Series A,11000000,SGD,AsiaDeals,2026-09-10,True,Fintech,kopi pay,0.77,8470000,True,,False
+18,19,2026-09-14,SoilSense,Agritech,Series A,1500000000,INR,TechWire,2026-09-14,True,Agritech,soilsense,0.012,18000000,True,,False
+19,20,18/09/2026,Dockside,Logistics,Series A,9000000,USD,TechWire,2026-09-18,True,Logistics,dockside,1,9000000,True,,False
+20,21,2026-09-21,GridCool,Climate,Seed,4000000,SGD,AsiaDeals,2026-09-21,True,Climate,gridcool,0.77,3080000,True,,False
+21,22,2026-09-25,ClearCap,Fintech,Pre-seed,1200000,USD,TechWire,2026-09-25,True,Fintech,clearcap,1,1200000,True,,False
+22,23,2026-10-02,Pulsewise,Healthtech,Series A,20000000,USD,Press release,2026-10-02,False,Healthtech,pulsewise,1,20000000,True,,False

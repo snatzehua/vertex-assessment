@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F4.3_rumoured",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:19:06+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Zappit\",\"hq_country\":\"India\",\"sector\":null,\"round\":\"Series C\",\"amount_usd\":100000000,\"lead_investors\":[\"Peacock Growth Fund\"],\"evidence\":\"Zappit is in talks to raise about US$100 million in a Series C round led by Peacock Growth Fund.\"}]}",
+  "usage": {
+    "prompt_tokens": 699,
+    "completion_tokens": 72,
+    "total_tokens": 771,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00014805,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.09
+}

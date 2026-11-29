@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "case_id": "F6.4_quotes_in_evidence",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:35+00:00",
+  "raw": "{\"companies\":[{\"name\":\"KhmerPay\",\"hq_country\":\"Cambodia\",\"sector\":\"Fintech\",\"round\":\"Series A\",\"amount_usd\":5000000,\"lead_investors\":[\"Angkor Capital\"],\"evidence\":\"Phnom Penh-based fintech \\\"KhmerPay\\\" said it had raised a \\\"US$5 million Series A\\\" led by \\\"Angkor Capital\\\"\"}]}",
+  "usage": {
+    "prompt_tokens": 695,
+    "completion_tokens": 79,
+    "total_tokens": 774,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00040439999999999996,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4.1-mini-2025-04-14",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.56
+}

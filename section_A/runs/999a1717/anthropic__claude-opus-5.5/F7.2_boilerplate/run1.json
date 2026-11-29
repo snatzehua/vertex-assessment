@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F7.2_boilerplate",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:48+00:00",
+  "raw": "{\"companies\":[{\"name\":\"BacSi Online\",\"hq_country\":\"Vietnam\",\"sector\":\"Telemedicine\",\"round\":\"Series A\",\"amount_usd\":8000000,\"lead_investors\":[\"Hoan Kiem Ventures\"],\"evidence\":\"Hanoi-based telemedicine startup BacSi Online has raised US$8 million in a Series A round led by Hoan Kiem Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1306,
+    "output_tokens": 312,
+    "cost": 0.011464,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.95
+}

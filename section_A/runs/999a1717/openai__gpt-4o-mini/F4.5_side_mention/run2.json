@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F4.5_side_mention",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:19:08+00:00",
+  "raw": "{\"companies\":[{\"name\":\"PromptLend\",\"hq_country\":\"Thailand\",\"sector\":\"Fintech\",\"round\":\"Series B\",\"amount_usd\":15000000,\"lead_investors\":[\"Chao Phraya Capital\"],\"evidence\":\"PromptLend raised a US$15 million Series B led by Chao Phraya Capital.\"},{\"name\":\"CashKu\",\"hq_country\":\"Indonesia\",\"sector\":null,\"round\":\"Seed\",\"amount_usd\":6000000,\"lead_investors\":[\"Java Ventures\"],\"evidence\":\"CashKu, based in Jakarta, also raised US$6 million in a seed round led by Java Ventures.\"}]}",
+  "usage": {
+    "prompt_tokens": 702,
+    "completion_tokens": 132,
+    "total_tokens": 834,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0001845,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 3.35
+}

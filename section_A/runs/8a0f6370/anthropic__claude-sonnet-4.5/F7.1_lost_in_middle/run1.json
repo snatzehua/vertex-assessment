@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F7.1_lost_in_middle",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:44+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"CoolChain\",\n      \"hq_country\": \"Malaysia\",\n      \"sector\": \"Cold-Chain Logistics\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 14000000,\n      \"lead_investors\": [\"Tanjung Capital\"],\n      \"evidence\": \"CoolChain said it had closed a US$14 million Series A led by Tanjung Capital\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 1300,
+    "output_tokens": 126,
+    "cost": 0.00579,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.09
+}

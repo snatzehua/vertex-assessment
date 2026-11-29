@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F3.4_hq_vs_dateline",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:52+00:00",
+  "raw": "```json\n{\"companies\":[{\"name\":\"Lua Xanh\",\"hq_country\":\"Vietnam\",\"sector\":\"Agritech\",\"round\":\"Series A\",\"amount_usd\":7000000,\"lead_investors\":[\"Mekong Partners\"],\"evidence\":\"Hanoi-headquartered agritech startup Lua Xanh has raised a US$7 million Series A led by Mekong Partners\"}]}\n```",
+  "usage": {
+    "input_tokens": 743,
+    "output_tokens": 100,
+    "cost": 0.003729,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.84
+}

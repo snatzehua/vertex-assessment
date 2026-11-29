@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F2.2_round_mapping_late",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:45+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"CargoMesh\",\n      \"hq_country\": \"Hong Kong\",\n      \"sector\": \"Logistics\",\n      \"round\": \"Series C+\",\n      \"amount_usd\": 120000000,\n      \"lead_investors\": [\"Pearl River Capital\"],\n      \"evidence\": \"CargoMesh has closed a US$120 million Series E round led by Pearl River Capital.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 726,
+    "output_tokens": 120,
+    "cost": 0.003978,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.78
+}

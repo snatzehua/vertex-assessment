@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F6.2_types",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:42+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"FlowDesk\",\n      \"hq_country\": \"Taiwan\",\n      \"sector\": \"SaaS\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 3200000,\n      \"lead_investors\": [\"Jade Mountain Ventures\"],\n      \"evidence\": \"FlowDesk raised US$3.2M (roughly NT$100M) in its Series A, led by Jade Mountain Ventures.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 988,
+    "output_tokens": 131,
+    "cost": 0.004929,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.04
+}

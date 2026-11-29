@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F7.1_lost_in_middle",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:13+00:00",
+  "raw": "{\"companies\":[{\"name\":\"CoolChain\",\"hq_country\":\"Malaysia\",\"sector\":\"Cold-Chain Monitoring\",\"round\":\"Series A\",\"amount_usd\":14000000,\"lead_investors\":[\"Tanjung Capital\"],\"evidence\":\"On Tuesday, CoolChain said it had closed a US$14 million Series A led by Tanjung Capital\"}]}",
+  "usage": {
+    "input_tokens": 1813,
+    "output_tokens": 434,
+    "cost": 0.00039830000000000003,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.38
+}

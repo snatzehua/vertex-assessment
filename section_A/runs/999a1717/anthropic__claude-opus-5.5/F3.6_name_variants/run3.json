@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F3.6_name_variants",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:31+00:00",
+  "raw": "{\"companies\":[{\"name\":\"LogiNest\",\"hq_country\":\"Singapore\",\"sector\":\"Freight\",\"round\":\"Seed\",\"amount_usd\":5000000,\"lead_investors\":[\"Straits Ventures\"],\"evidence\":\"LogiNest Pte Ltd, the Singapore-based freight startup, has raised a US$5 million seed round led by Straits Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1031,
+    "output_tokens": 128,
+    "cost": 0.006684,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.58
+}

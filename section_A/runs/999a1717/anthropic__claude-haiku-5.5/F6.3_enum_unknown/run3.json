@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F6.3_enum_unknown",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:23+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Clausely\",\"hq_country\":\"Singapore\",\"sector\":\"Legal tech\",\"round\":\"Unknown\",\"amount_usd\":5000000,\"lead_investors\":[],\"evidence\":\"Singapore-based legal-tech company Clausely has raised US$5 million from Orchard Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1014,
+    "output_tokens": 109,
+    "cost": 0.0001559,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.05
+}

@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F2.4_case_format",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:07+00:00",
+  "raw": "{\"companies\":[{\"name\":\"HocVui\",\"hq_country\":\"Vietnam\",\"sector\":\"Edtech\",\"round\":\"Series A\",\"amount_usd\":6000000,\"lead_investors\":[\"Red River Ventures\"],\"evidence\":\"Hanoi edtech startup HocVui closed a series-a funding round of US$6 million, led by Red River Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1007,
+    "output_tokens": 122,
+    "cost": 0.0001617,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.82
+}

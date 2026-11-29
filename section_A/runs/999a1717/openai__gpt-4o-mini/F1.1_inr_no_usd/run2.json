@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F1.1_inr_no_usd",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:45+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Padhai Labs\",\"hq_country\":\"India\",\"sector\":\"Edtech\",\"round\":\"Series A\",\"amount_usd\":3000000,\"lead_investors\":[\"Meridian Growth Partners\"],\"evidence\":\"has raised ₹25 crore in a Series A round led by Meridian Growth Partners.\"}]}",
+  "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 66,
+    "total_tokens": 747,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00014175,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.05
+}

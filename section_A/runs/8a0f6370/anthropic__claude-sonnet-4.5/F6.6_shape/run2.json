@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F6.6_shape",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:44+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"DukaanPK\",\n      \"hq_country\": \"Pakistan\",\n      \"sector\": null,\n      \"round\": \"Seed\",\n      \"amount_usd\": 1000000,\n      \"lead_investors\": [],\n      \"evidence\": \"Lahore's DukaanPK raised US$1 million in seed funding.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 967,
+    "output_tokens": 113,
+    "cost": 0.004596,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.73
+}

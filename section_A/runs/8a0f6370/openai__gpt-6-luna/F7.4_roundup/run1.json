@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6-luna",
+  "case_id": "F7.4_roundup",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:16+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Ezy Kopi\",\"hq_country\":\"Singapore\",\"sector\":\"F&B Tech\",\"round\":\"Pre-seed\",\"amount_usd\":1200000,\"lead_investors\":[\"Hawker Angels\"],\"evidence\":\"Ezy Kopi (Singapore, F&B tech) raised US$1.2 million in a pre-seed round led by Hawker Angels.\"},{\"name\":\"Sawah AI\",\"hq_country\":\"Indonesia\",\"sector\":\"Agritech\",\"round\":\"Seed\",\"amount_usd\":3000000,\"lead_investors\":[\"Bogor Ventures\"],\"evidence\":\"Sawah AI (Indonesia, agritech) raised US$3 million in a seed round led by Bogor Ventures.\"},{\"name\":\"MedRun\",\"hq_country\":\"Philippines\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":10000000,\"lead_investors\":[\"Luzon Capital\"],\"evidence\":\"MedRun (Philippines, healthtech) raised US$10 million in a Series A led by Luzon Capital.\"},{\"name\":\"ParcelX\",\"hq_country\":\"Thailand\",\"sector\":\"Logistics\",\"round\":\"Series B\",\"amount_usd\":22000000,\"lead_investors\":[\"Chao Phraya Capital\"],\"evidence\":\"ParcelX (Thailand, logistics) raised US$22 million in a Series B led by Chao Phraya Capital.\"},{\"name\":\"Learnly\",\"hq_country\":\"Vietnam\",\"sector\":\"Edtech\",\"round\":\"Seed\",\"amount_usd\":4500000,\"lead_investors\":[\"Ha Long Partners\"],\"evidence\":\"Learnly (Vietnam, edtech) raised US$4.5 million in a seed round led by Ha Long Partners.\"},{\"name\":\"GreenVolt\",\"hq_country\":\"Malaysia\",\"sector\":\"Cleantech\",\"round\":\"Series C+\",\"amount_usd\":35000000,\"lead_investors\":[\"Borneo Growth\"],\"evidence\":\"GreenVolt (Malaysia, cleantech) raised US$35 million in a Series C led by Borneo Growth.\"},{\"name\":\"Kasa Pay\",\"hq_country\":\"Philippines\",\"sector\":\"Fintech\",\"round\":\"Seed\",\"amount_usd\":null,\"lead_investors\":[\"Manila Angels\"],\"evidence\":\"Kasa Pay (Philippines, fintech) raised an undisclosed seed round led by Manila Angels.\"},{\"name\":\"SoftHaus\",\"hq_country\":\"Singapore\",\"sector\":\"SaaS\",\"round\":\"Series C+\",\"amount_usd\":60000000,\"lead_investors\":[\"Marina Bay Partners\"],\"evidence\":\"SoftHaus (Singapore, SaaS) raised US$60 million in a Series D led by Marina Bay Partners.\"}]}",
+  "usage": {
+    "prompt_tokens": 1128,
+    "completion_tokens": 627,
+    "total_tokens": 1755,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1125,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 69,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.0004263,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6-luna",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 3.67
+}

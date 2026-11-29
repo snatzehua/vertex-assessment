@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "F5.2_disguised_correction",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:38+00:00",
+  "raw": "{\n  \"companies\": [\n    {\n      \"name\": \"Lanka Pay\",\n      \"hq_country\": \"Sri Lanka\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 3000000,\n      \"lead_investors\": [\"Serendib Ventures\"],\n      \"evidence\": \"Colombo-based fintech Lanka Pay raised a US$3 million seed round led by Serendib Ventures.\"\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 100,
+    "total_tokens": 1041,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.002882,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.35
+}

@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F6.6_shape",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:19:21+00:00",
+  "raw": "{\"companies\":[{\"name\":\"DukaanPK\",\"hq_country\":\"Pakistan\",\"sector\":null,\"round\":\"Seed\",\"amount_usd\":1000000,\"lead_investors\":[],\"evidence\":\"Lahore's DukaanPK raised US$1 million in seed funding.\"}]}",
+  "usage": {
+    "prompt_tokens": 671,
+    "completion_tokens": 58,
+    "total_tokens": 729,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00013544999999999999,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.9
+}

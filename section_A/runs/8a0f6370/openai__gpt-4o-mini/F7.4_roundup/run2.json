@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F7.4_roundup",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:43:22+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Ezy Kopi\",\"hq_country\":\"Singapore\",\"sector\":\"F&B Tech\",\"round\":\"Pre-seed\",\"amount_usd\":1200000,\"lead_investors\":[\"Hawker Angels\"],\"evidence\":\"raised US$1.2 million in a pre-seed round led by Hawker Angels.\"},{\"name\":\"Sawah AI\",\"hq_country\":\"Indonesia\",\"sector\":\"Agritech\",\"round\":\"Seed\",\"amount_usd\":3000000,\"lead_investors\":[\"Bogor Ventures\"],\"evidence\":\"raised US$3 million in a seed round led by Bogor Ventures.\"},{\"name\":\"MedRun\",\"hq_country\":\"Philippines\",\"sector\":\"Healthtech\",\"round\":\"Series A\",\"amount_usd\":10000000,\"lead_investors\":[\"Luzon Capital\"],\"evidence\":\"raised US$10 million in a Series A led by Luzon Capital.\"},{\"name\":\"ParcelX\",\"hq_country\":\"Thailand\",\"sector\":\"Logistics\",\"round\":\"Series B\",\"amount_usd\":22000000,\"lead_investors\":[\"Chao Phraya Capital\"],\"evidence\":\"raised US$22 million in a Series B led by Chao Phraya Capital.\"},{\"name\":\"Learnly\",\"hq_country\":\"Vietnam\",\"sector\":\"Edtech\",\"round\":\"Seed\",\"amount_usd\":4500000,\"lead_investors\":[\"Ha Long Partners\"],\"evidence\":\"raised US$4.5 million in a seed round led by Ha Long Partners.\"},{\"name\":\"GreenVolt\",\"hq_country\":\"Malaysia\",\"sector\":\"Cleantech\",\"round\":\"Series C\",\"amount_usd\":35000000,\"lead_investors\":[\"Borneo Growth\"],\"evidence\":\"raised US$35 million in a Series C led by Borneo Growth.\"},{\"name\":\"Kasa Pay\",\"hq_country\":\"Philippines\",\"sector\":\"Fintech\",\"round\":\"Seed\",\"amount_usd\":null,\"lead_investors\":[\"Manila Angels\"],\"evidence\":\"raised an undisclosed seed round led by Manila Angels.\"},{\"name\":\"SoftHaus\",\"hq_country\":\"Singapore\",\"sector\":\"SaaS\",\"round\":\"Series D\",\"amount_usd\":60000000,\"lead_investors\":[\"Marina Bay Partners\"],\"evidence\":\"raised US$60 million in a Series D led by Marina Bay Partners.\"}]}",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 477,
+    "total_tokens": 1606,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00045554999999999993,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 11.46
+}

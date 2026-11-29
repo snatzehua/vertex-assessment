@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F6.2_types",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:22+00:00",
+  "raw": "{\"companies\":[{\"name\":\"FlowDesk\",\"hq_country\":\"Taiwan\",\"sector\":\"SaaS\",\"round\":\"Series A\",\"amount_usd\":3200000,\"lead_investors\":[\"Jade Mountain Ventures\"],\"evidence\":\"Taichung-based SaaS startup FlowDesk raised US$3.2M (roughly NT$100M) in its Series A, led by Jade Mountain Ventures.\"}]}",
+  "usage": {
+    "input_tokens": 1023,
+    "output_tokens": 374,
+    "cost": 0.0002893,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.73
+}

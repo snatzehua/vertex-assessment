@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "case_id": "F4.2_past_round",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:26+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Shieldwise\",\"hq_country\":\"Singapore\",\"sector\":\"Cybersecurity\",\"round\":\"Series A\",\"amount_usd\":12000000,\"lead_investors\":[\"Lion City Ventures\"],\"evidence\":\"raised a US$12 million Series A led by Lion City Ventures in 2024\"}]}",
+  "usage": {
+    "prompt_tokens": 699,
+    "completion_tokens": 64,
+    "total_tokens": 763,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.000382,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4.1-mini-2025-04-14",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.42
+}

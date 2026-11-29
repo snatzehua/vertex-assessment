@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F1.3_ambiguous_dollar",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:59+00:00",
+  "raw": "{\"companies\":[{\"name\":\"FieldPulse\",\"hq_country\":\"Australia\",\"sector\":\"Agtech\",\"round\":\"Seed\",\"amount_usd\":8000000,\"lead_investors\":[\"Wattle Capital\"],\"evidence\":\"Sydney-based agtech company FieldPulse raised $8 million in seed funding led by Wattle Capital\"}]}",
+  "usage": {
+    "input_tokens": 1011,
+    "output_tokens": 119,
+    "cost": 0.00016060000000000003,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 0.87
+}

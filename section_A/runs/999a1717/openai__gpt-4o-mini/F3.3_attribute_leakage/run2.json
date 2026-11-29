@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F3.3_attribute_leakage",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:19:00+00:00",
+  "raw": "{\"companies\":[{\"name\":\"PasarKu\",\"hq_country\":\"Indonesia\",\"sector\":null,\"round\":\"Seed\",\"amount_usd\":4000000,\"lead_investors\":[\"Komodo Ventures\"],\"evidence\":\"PasarKu raised a US$4 million seed round led by Komodo Ventures.\"},{\"name\":\"TaniMaju\",\"hq_country\":\"Indonesia\",\"sector\":null,\"round\":\"Series A\",\"amount_usd\":11000000,\"lead_investors\":[\"Borobudur Capital\"],\"evidence\":\"TaniMaju secured a US$11 million Series A led by Borobudur Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 126,
+    "total_tokens": 839,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00018255000000000002,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.56
+}

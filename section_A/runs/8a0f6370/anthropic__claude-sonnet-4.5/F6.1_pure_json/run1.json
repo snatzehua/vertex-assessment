@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F6.1_pure_json",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:40+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"BruMart\",\n      \"hq_country\": \"Brunei\",\n      \"sector\": \"E-commerce\",\n      \"round\": \"Seed\",\n      \"amount_usd\": null,\n      \"lead_investors\": [],\n      \"evidence\": \"BruMart has raised an undisclosed seed round from local angel investors.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 979,
+    "output_tokens": 110,
+    "cost": 0.004587,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.99
+}

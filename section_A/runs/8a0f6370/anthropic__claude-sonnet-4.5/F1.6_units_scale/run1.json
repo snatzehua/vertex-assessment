@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F1.6_units_scale",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:23+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Giao Nhanh\",\n      \"hq_country\": \"Vietnam\",\n      \"sector\": \"Logistics\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 2500000,\n      \"lead_investors\": [\n        \"Lotus Bridge Capital\"\n      ],\n      \"evidence\": \"raised US$2.5mn in seed funding led by Lotus Bridge Capital\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 979,
+    "output_tokens": 124,
+    "cost": 0.004797,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.2
+}

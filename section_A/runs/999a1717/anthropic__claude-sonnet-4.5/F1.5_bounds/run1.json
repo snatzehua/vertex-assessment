@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F1.5_bounds",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:39+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Seguro.ph\",\n      \"hq_country\": \"Philippines\",\n      \"sector\": \"Insurtech\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 10000000,\n      \"lead_investors\": [\"Archipelago Ventures\"],\n      \"evidence\": \"Manila-based insurtech Seguro.ph raised more than US$10 million in a Series A led by Archipelago Ventures.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 729,
+    "output_tokens": 131,
+    "cost": 0.004152,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.9
+}

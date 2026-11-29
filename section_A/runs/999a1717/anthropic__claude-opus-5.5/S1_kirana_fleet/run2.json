@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "S1_kirana_fleet",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:07+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Kirana Fleet\",\"hq_country\":\"Indonesia\",\"sector\":\"Logistics\",\"round\":\"Series A\",\"amount_usd\":12000000,\"lead_investors\":[\"Northbridge Capital\"],\"evidence\":\"Jakarta-based logistics startup Kirana Fleet has raised a US$12 million Series A led by Northbridge Capital\"}]}",
+  "usage": {
+    "input_tokens": 1023,
+    "output_tokens": 130,
+    "cost": 0.006692,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.84
+}

@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F3.5_sector_inference",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:54+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Krishiyantra\",\n      \"hq_country\": \"India\",\n      \"sector\": null,\n      \"round\": \"Seed\",\n      \"amount_usd\": 2000000,\n      \"lead_investors\": [\"Monsoon Capital\"],\n      \"evidence\": \"Mumbai's Krishiyantra raised a US$2 million seed round led by Monsoon Capital.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 722,
+    "output_tokens": 120,
+    "cost": 0.003966,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.62
+}

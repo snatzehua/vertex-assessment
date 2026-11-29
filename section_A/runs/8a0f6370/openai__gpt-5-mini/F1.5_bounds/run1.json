@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-5-mini",
+  "case_id": "F1.5_bounds",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:40:19+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Seguro.ph\",\"hq_country\":\"Philippines\",\"sector\":\"Insurtech\",\"round\":\"Series A\",\"amount_usd\":10000000,\"lead_investors\":[\"Archipelago Ventures\"],\"evidence\":\"Manila-based insurtech Seguro.ph raised more than US$10 million in a Series A led by Archipelago Ventures.\"}]}",
+  "usage": {
+    "prompt_tokens": 915,
+    "completion_tokens": 595,
+    "total_tokens": 1510,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00141875,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-5-mini-2025-08-07",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 7.92
+}

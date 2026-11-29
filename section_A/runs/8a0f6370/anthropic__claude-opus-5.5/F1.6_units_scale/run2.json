@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F1.6_units_scale",
+  "run": 2,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:22+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Giao Nhanh\",\"hq_country\":\"Vietnam\",\"sector\":\"Logistics\",\"round\":\"Seed\",\"amount_usd\":2500000,\"lead_investors\":[\"Lotus Bridge Capital\"],\"evidence\":\"Ho Chi Minh City logistics startup Giao Nhanh raised US$2.5mn in seed funding led by Lotus Bridge Capital.\"}]}",
+  "usage": {
+    "input_tokens": 1347,
+    "output_tokens": 141,
+    "cost": 0.008208,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.04
+}

@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F1.2_stated_usd_conversion",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:42:56+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Keyhaven\",\"hq_country\":\"Singapore\",\"sector\":\"Proptech\",\"round\":\"Series B\",\"amount_usd\":14800000,\"lead_investors\":[\"Halcyon Ventures\"],\"evidence\":\"secured S$20 million (about US$14.8 million) in Series B funding led by Halcyon Ventures\"}]}",
+  "usage": {
+    "prompt_tokens": 923,
+    "completion_tokens": 72,
+    "total_tokens": 995,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00018164999999999997,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 1.88
+}

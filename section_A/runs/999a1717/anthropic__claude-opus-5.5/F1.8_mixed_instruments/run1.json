@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-opus-5.5",
+  "case_id": "F1.8_mixed_instruments",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:13:17+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Volta Moto\",\"hq_country\":\"Indonesia\",\"sector\":\"EV\",\"round\":\"Series B\",\"amount_usd\":25000000,\"lead_investors\":[\"Garuda Partners\"],\"evidence\":\"Volta Moto secured US$25 million, comprising a US$15 million Series B equity round led by Garuda Partners and US$10 million in venture debt\"}]}",
+  "usage": {
+    "input_tokens": 1037,
+    "output_tokens": 626,
+    "cost": 0.016668,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 5.97
+}

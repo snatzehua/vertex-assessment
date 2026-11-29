@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F3.1_participant_vs_lead",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:29+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Chalo\",\n      \"hq_country\": \"Bangladesh\",\n      \"sector\": \"Ride-Hailing\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 9000000,\n      \"lead_investors\": [\"Sundarban Partners\"],\n      \"evidence\": \"Dhaka-based ride-hailing startup Chalo raised US$9 million in a Series A.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 994,
+    "output_tokens": 126,
+    "cost": 0.004872,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.89
+}

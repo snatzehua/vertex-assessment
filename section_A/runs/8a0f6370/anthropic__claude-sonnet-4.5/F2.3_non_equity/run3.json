@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F2.3_non_equity",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:28+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"VoltCell\",\n      \"hq_country\": \"Taiwan\",\n      \"sector\": \"Battery\",\n      \"round\": \"Unknown\",\n      \"amount_usd\": 5000000,\n      \"lead_investors\": [],\n      \"evidence\": \"Taipei-based battery startup VoltCell has raised US$5 million through a convertible note from Formosa Angels.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 974,
+    "output_tokens": 117,
+    "cost": 0.004677,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.86
+}

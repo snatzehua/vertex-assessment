@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F2.1_round_from_amount",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:25+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Arkbot\",\n      \"hq_country\": \"South Korea\",\n      \"sector\": \"Robotics\",\n      \"round\": \"Unknown\",\n      \"amount_usd\": 50000000,\n      \"lead_investors\": [],\n      \"evidence\": \"Seoul-based robotics startup Arkbot raised US$50 million from Hanbit Ventures and Daeyang Capital.\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 975,
+    "output_tokens": 121,
+    "cost": 0.00474,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.85
+}

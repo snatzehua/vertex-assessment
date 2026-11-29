@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F4.2_past_round",
+  "run": 3,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:14:56+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"Shieldwise\",\n      \"hq_country\": \"Singapore\",\n      \"sector\": \"Cybersecurity\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 12000000,\n      \"lead_investors\": [\"Lion City Ventures\"],\n      \"evidence\": \"raised a US$12 million Series A led by Lion City Ventures in 2024\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 751,
+    "output_tokens": 120,
+    "cost": 0.004053,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.59
+}

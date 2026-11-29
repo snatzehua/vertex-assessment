@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F3.3_attribute_leakage",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:31+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"PasarKu\",\n      \"hq_country\": \"Indonesia\",\n      \"sector\": null,\n      \"round\": \"Seed\",\n      \"amount_usd\": 4000000,\n      \"lead_investors\": [\"Komodo Ventures\"],\n      \"evidence\": \"Jakarta-based PasarKu raised a US$4 million seed round led by Komodo Ventures.\"\n    },\n    {\n      \"name\": \"TaniMaju\",\n      \"hq_country\": \"Indonesia\",\n      \"sector\": null,\n      \"round\": \"Series A\",\n      \"amount_usd\": 11000000,\n      \"lead_investors\": [\"Borobudur Capital\"],\n      \"evidence\": \"Surabaya's TaniMaju secured a US$11 million Series A led by Borobudur Capital\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 1019,
+    "output_tokens": 228,
+    "cost": 0.006477,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.65
+}

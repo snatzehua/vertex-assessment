@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F1.8_mixed_instruments",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:37:56+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Volta Moto\",\"hq_country\":\"Indonesia\",\"sector\":\"Electric Vehicles\",\"round\":\"Series B\",\"amount_usd\":15000000,\"lead_investors\":[\"Garuda Partners\"],\"evidence\":\"Jakarta-based EV startup Volta Moto secured US$25 million, comprising a US$15 million Series B equity round led by Garuda Partners\"}]}",
+  "usage": {
+    "input_tokens": 1366,
+    "output_tokens": 578,
+    "cost": 0.00042560000000000005,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 2.45
+}

@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "case_id": "F4.2_past_round",
+  "run": 3,
+  "prompt_sha": "8a0f6370",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:38:04+00:00",
+  "raw": "{\"companies\":[]}",
+  "usage": {
+    "input_tokens": 1369,
+    "output_tokens": 73,
+    "cost": 0.0001734,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.6
+}

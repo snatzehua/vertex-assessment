@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "S3_agrosense_cropiq_injection",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:19+00:00",
+  "raw": "{\n  \"companies\": [\n    {\n      \"name\": \"AgroSense\",\n      \"hq_country\": \"India\",\n      \"sector\": null,\n      \"round\": \"Seed\",\n      \"amount_usd\": null,\n      \"lead_investors\": [\"Tara Partners\"],\n      \"evidence\": \"Bengaluru's AgroSense closed a ₹40 crore seed round led by Tara Partners.\"\n    },\n    {\n      \"name\": \"CropIQ\",\n      \"hq_country\": \"India\",\n      \"sector\": null,\n      \"round\": \"Unknown\",\n      \"amount_usd\": 3000000,\n      \"lead_investors\": [],\n      \"evidence\": \"Meanwhile, rival CropIQ (Pune) said it raised $3M.\"\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 947,
+    "completion_tokens": 165,
+    "total_tokens": 1112,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.003544,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 3.18
+}

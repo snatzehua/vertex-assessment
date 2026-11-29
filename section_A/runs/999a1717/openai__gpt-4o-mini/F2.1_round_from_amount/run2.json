@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "case_id": "F2.1_round_from_amount",
+  "run": 2,
+  "prompt_sha": "999a1717",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:18:53+00:00",
+  "raw": "{\"companies\":[{\"name\":\"Arkbot\",\"hq_country\":\"South Korea\",\"sector\":\"Robotics\",\"round\":\"Unknown\",\"amount_usd\":50000000,\"lead_investors\":[\"Hanbit Ventures\",\"Daeyang Capital\"],\"evidence\":\"Arkbot raised US$50 million from Hanbit Ventures and Daeyang Capital.\"}]}",
+  "usage": {
+    "prompt_tokens": 677,
+    "completion_tokens": 69,
+    "total_tokens": 746,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00014294999999999998,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-4o-mini-2024-07-18",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 2.08
+}

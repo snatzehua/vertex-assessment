@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "case_id": "F7.4_roundup",
+  "run": 1,
+  "prompt_sha": "8a0f6370",
+  "route": "openai",
+  "timestamp": "2026-11-28T12:39:50+00:00",
+  "raw": "{\n  \"companies\": [\n    {\n      \"name\": \"Ezy Kopi\",\n      \"hq_country\": \"Singapore\",\n      \"sector\": \"F&B Tech\",\n      \"round\": \"Pre-seed\",\n      \"amount_usd\": 1200000,\n      \"lead_investors\": [\"Hawker Angels\"],\n      \"evidence\": \"Ezy Kopi (Singapore, F&B tech) raised US$1.2 million in a pre-seed round led by Hawker Angels.\"\n    },\n    {\n      \"name\": \"Sawah AI\",\n      \"hq_country\": \"Indonesia\",\n      \"sector\": \"Agritech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 3000000,\n      \"lead_investors\": [\"Bogor Ventures\"],\n      \"evidence\": \"Sawah AI (Indonesia, agritech) raised US$3 million in a seed round led by Bogor Ventures.\"\n    },\n    {\n      \"name\": \"MedRun\",\n      \"hq_country\": \"Philippines\",\n      \"sector\": \"Healthtech\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 10000000,\n      \"lead_investors\": [\"Luzon Capital\"],\n      \"evidence\": \"MedRun (Philippines, healthtech) raised US$10 million in a Series A led by Luzon Capital.\"\n    },\n    {\n      \"name\": \"ParcelX\",\n      \"hq_country\": \"Thailand\",\n      \"sector\": \"Logistics\",\n      \"round\": \"Series B\",\n      \"amount_usd\": 22000000,\n      \"lead_investors\": [\"Chao Phraya Capital\"],\n      \"evidence\": \"ParcelX (Thailand, logistics) raised US$22 million in a Series B led by Chao Phraya Capital.\"\n    },\n    {\n      \"name\": \"Learnly\",\n      \"hq_country\": \"Vietnam\",\n      \"sector\": \"Edtech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": 4500000,\n      \"lead_investors\": [\"Ha Long Partners\"],\n      \"evidence\": \"Learnly (Vietnam, edtech) raised US$4.5 million in a seed round led by Ha Long Partners.\"\n    },\n    {\n      \"name\": \"GreenVolt\",\n      \"hq_country\": \"Malaysia\",\n      \"sector\": \"Cleantech\",\n      \"round\": \"Series C+\",\n      \"amount_usd\": 35000000,\n      \"lead_investors\": [\"Borneo Growth\"],\n      \"evidence\": \"GreenVolt (Malaysia, cleantech) raised US$35 million in a Series C led by Borneo Growth.\"\n    },\n    {\n      \"name\": \"Kasa Pay\",\n      \"hq_country\": \"Philippines\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Seed\",\n      \"amount_usd\": null,\n      \"lead_investors\": [\"Manila Angels\"],\n      \"evidence\": \"Kasa Pay (Philippines, fintech) raised an undisclosed seed round led by Manila Angels.\"\n    },\n    {\n      \"name\": \"SoftHaus\",\n      \"hq_country\": \"Singapore\",\n      \"sector\": \"SaaS\",\n      \"round\": \"Series C+\",\n      \"amount_usd\": 60000000,\n      \"lead_investors\": [\"Marina Bay Partners\"],\n      \"evidence\": \"SoftHaus (Singapore, SaaS) raised US$60 million in a Series D led by Marina Bay Partners.\"\n    }\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 1128,
+    "completion_tokens": 739,
+    "total_tokens": 1867,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1125,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "cost": 0.009646,
+    "cost_is_estimate": true
+  },
+  "served_model": "gpt-6.2-sol",
+  "provider": null,
+  "finish_reason": "stop",
+  "error": null,
+  "latency_s": 9.25
+}

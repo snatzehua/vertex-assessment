@@ -1,0 +1,19 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "case_id": "F6.4_quotes_in_evidence",
+  "run": 1,
+  "prompt_sha": "999a1717",
+  "route": "anthropic",
+  "timestamp": "2026-11-28T12:15:07+00:00",
+  "raw": "```json\n{\n  \"companies\": [\n    {\n      \"name\": \"KhmerPay\",\n      \"hq_country\": \"Cambodia\",\n      \"sector\": \"Fintech\",\n      \"round\": \"Series A\",\n      \"amount_usd\": 5000000,\n      \"lead_investors\": [\"Angkor Capital\"],\n      \"evidence\": \"raised a \\\"US$5 million Series A\\\" led by \\\"Angkor Capital\\\"\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "input_tokens": 747,
+    "output_tokens": 120,
+    "cost": 0.004041,
+    "cost_is_estimate": true
+  },
+  "provider": "anthropic-direct",
+  "finish_reason": "end_turn",
+  "error": null,
+  "latency_s": 1.75
+}
